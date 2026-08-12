@@ -1,0 +1,8 @@
+{
+  "hostname": "HQ-Core-SW1",
+  "vendor": "Cisco",
+  "interfaces": [
+    {"name": "GigabitEthernet0/1", "status": "up", "vlan": 10},
+    {"name": "GigabitEthernet0/2", "status": "down", "vlan": 20}
+  ]
+}
