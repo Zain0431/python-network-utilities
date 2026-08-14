@@ -1,3 +1,5 @@
+from device import NetworkDevice
+
 def greet_engineer():
     return "Automation starts today."
 
@@ -11,10 +13,11 @@ def load_switch_data(file_path):
         return json.load(file)
 
 
-data = load_switch_data("../data_formats/switch.json")
+SW1 = load_switch_data("../data_formats/switch.json")
 
+switch1 = NetworkDevice(SW1["hostname"], SW1["ip"], SW1["vendor"])
 
-print(greet_engineer())
-print(describe_interface("GigabitEthernet0/1", "up"))
-print(describe_interface("GigabitEthernet0/2"))
-print(data["hostname"], data["vendor"])
+for interface in SW1["interfaces"]:
+    switch1.add_interface(interface["name"], interface["status"])
+
+print(switch1.summary())
