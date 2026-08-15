@@ -1,5 +1,5 @@
 {
-  "hostname": "HQ-Core-SW1",
+  "hostname: "HQ-Core-SW1",
   "vendor": "Cisco",
   "ip": "192.168.1.100/24",
   "interfaces": [

@@ -1,11 +1,31 @@
-from device import NetworkDevice
+import logging
 import json
 
-switch1 = NetworkDevice("SW-1", "192.168.1.100", "cisco")
-switch1.add_interface("Gi0/1", "Up")
-switch1.add_interface("Gi0/2", "Down") 
-print(switch1.summary())
+logging.basicConfig(filename = "automation.log", filemode = "w", level = logging.INFO, format = "%(asctime)s %(levelname)s %(message)s")
 
-switch2 = load_switch_data("../data_formats/switch.json")
+logging.info("Script started.")
 
-print(switch2)
+logging.warning("Example warning - device unreachable.")
+
+def load_switch_data(file_path):
+    try:
+        with open(file_path) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        logging.error(f"File not found: {file_path}")
+        return None
+    except json.JSONDecodeError:
+        logging.error(f"invalid JSON in file: {file_path}")
+        return None
+
+def summary(device):
+    if device is None:
+        return "No device data available."
+    return f"{device['hostname']} {device['vendor']} at {device['ip']} - {len(device['interfaces'])} interfaces"
+
+
+switch1 = load_switch_data("../data_formats/switch.json")
+print(summary(switch1))
+
+switch2 = load_switch_data("../data_formats/switch2.json")
+print(summary(switch2))

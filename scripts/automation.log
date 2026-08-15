@@ -1,0 +1,4 @@
+2026-08-15 08:11:55,343 INFO Script started.
+2026-08-15 08:11:55,343 WARNING Example warning - device unreachable.
+2026-08-15 08:11:55,343 ERROR invalid JSON in file: ../data_formats/switch.json
+2026-08-15 08:11:55,343 ERROR File not found: ../data_formats/switch2.json
