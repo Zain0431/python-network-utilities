@@ -16,4 +16,5 @@ except Exception as e:
     print(f"An error occurred: {e}")
 finally:
     if connection:
+        print("Closing the connection...")
         connection.disconnect()
