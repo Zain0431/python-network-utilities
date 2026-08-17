@@ -4,9 +4,9 @@ logging.basicConfig(filename = "automation.log", filemode = "a", level = logging
 
 from netmiko import ConnectHandler
 
-devices = [{"device_type": "cisco_ios", "host": "192.168.1.101", "username": "zain", "password": "cisco123!"}]
+devices = [{"device_type": "cisco_ios", "host": "192.168.1.101", "username": "zain", "password": "cisco123!"}, {"device_type": "cisco_ios", "host": "192.168.1.102", "username": "zain", "password": "cisco123!"}]
 
-commands = ["show version", "show ip interface brief"]
+commands = ["show version", "show ip interface brief", "show running-config"]
 
 for device in devices:
     try: 

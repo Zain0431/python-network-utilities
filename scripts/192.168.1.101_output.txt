@@ -6,7 +6,7 @@ Compiled Tue 19-Sep-17 10:03 by prod_rel_team
 
 ROM: Bootstrap program is Linux
 
-R5 uptime is 50 minutes
+R5 uptime is 1 hour, 24 minutes
 System returned to ROM by reload at 0
 System image file is "unix:/opt/unetlab/addons/iol/bin/i86bi_linux-adventerprisek9-ms.156-"
 Last reload reason: Unknown reason
@@ -44,4 +44,136 @@ Ethernet0/0                192.168.1.101   YES NVRAM  up                    up
 Ethernet0/1                unassigned      YES NVRAM  administratively down down    
 Ethernet0/2                unassigned      YES NVRAM  administratively down down    
 Ethernet0/3                unassigned      YES NVRAM  administratively down down    
+
+---show running-config---
+Building configuration...
+
+  
+Current configuration : 1257 bytes
+!
+version 15.6
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+!
+hostname R5
+!
+boot-start-marker
+boot-end-marker
+!
+!
+enable secret 5 $1$wXki$vCKHEuevTvQOdeNzN4Dmo1
+!
+no aaa new-model
+!
+!
+!
+mmi polling-interval 60
+no mmi auto-configure
+no mmi pvc
+mmi snmp-timeout 180
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+
+
+!
+!
+!
+!
+ip domain name zain.com
+ip cef
+no ipv6 cef
+!
+multilink bundle-name authenticated
+!
+!
+!
+!
+!
+!
+!
+!
+!
+username zain privilege 15 password 0 cisco123!
+!
+redundancy
+!
+!
+! 
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+interface Ethernet0/0
+ ip address 192.168.1.101 255.255.255.0
+!
+interface Ethernet0/1
+ no ip address
+ shutdown
+!
+interface Ethernet0/2
+ no ip address
+ shutdown
+!
+interface Ethernet0/3
+ no ip address
+ shutdown
+!
+ip forward-protocol nd
+!
+!
+no ip http server
+no ip http secure-server
+ip ssh version 2
+ip ssh server algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+ip ssh client algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+!
+ipv6 ioam timestamp
+!
+!
+!
+control-plane
+!
+!
+!
+!
+!
+!
+!
+!
+line con 0
+ logging synchronous
+line aux 0
+line vty 0 4
+ exec-timeout 30 0
+ session-limit 3
+ logging synchronous
+ login local
+ transport input ssh
+!
+ntp server pool.ntp.org
+ntp server time-pnp.cisco.com
+!
+end
+
 

@@ -39,3 +39,11 @@ Authentication failed.
 2026-08-17 08:03:52,807 INFO Script started.
 2026-08-17 08:03:52,807 WARNING Example warning - device unreachable.
 2026-08-17 08:03:52,807 ERROR File not found: ../data_formats/switch2.json
+2026-08-17 08:21:16,791 INFO Connected (version 2.0, client Cisco-1.25)
+2026-08-17 08:21:17,249 INFO Authentication (password) successful!
+2026-08-17 08:21:18,055 INFO Connected (version 2.0, client Cisco-1.25)
+2026-08-17 08:21:18,311 INFO Authentication (password) successful!
+2026-08-17 08:22:04,380 INFO Connected (version 2.0, client Cisco-1.25)
+2026-08-17 08:22:04,634 INFO Authentication (password) successful!
+2026-08-17 08:22:05,705 INFO Connected (version 2.0, client Cisco-1.25)
+2026-08-17 08:22:05,956 INFO Authentication (password) successful!
