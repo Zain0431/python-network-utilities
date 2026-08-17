@@ -1,7 +1,7 @@
 import logging
 import json
 
-logging.basicConfig(filename = "automation.log", filemode = "w", level = logging.INFO, format = "%(asctime)s %(levelname)s %(message)s")
+logging.basicConfig(filename = "automation.log", filemode = "a", level = logging.INFO, format = "%(asctime)s %(levelname)s %(message)s")
 
 logging.info("Script started.")
 

@@ -2,3 +2,40 @@
 2026-08-15 08:11:55,343 WARNING Example warning - device unreachable.
 2026-08-15 08:11:55,343 ERROR invalid JSON in file: ../data_formats/switch.json
 2026-08-15 08:11:55,343 ERROR File not found: ../data_formats/switch2.json
+2026-08-17 07:34:49,462 INFO Connected (version 2.0, client Cisco-1.25)
+2026-08-17 07:34:49,715 INFO Authentication (password) successful!
+2026-08-17 07:35:01,634 INFO Connected (version 2.0, client OpenSSH_8.9p1)
+2026-08-17 07:35:03,945 INFO Authentication (password) failed.
+2026-08-17 07:35:03,946 ERROR Failed to connect to 192.168.1.200: Authentication to device failed.
+
+Common causes of this problem are:
+1. Invalid username and password
+2. Incorrect SSH-key file
+3. Connecting to the wrong device
+
+Device settings: cisco_ios 192.168.1.200:22
+
+
+Authentication failed.
+2026-08-17 07:35:20,009 INFO Connected (version 2.0, client Cisco-1.25)
+2026-08-17 07:35:20,253 INFO Authentication (password) successful!
+2026-08-17 07:39:36,674 INFO Connected (version 2.0, client Cisco-1.25)
+2026-08-17 07:39:38,019 INFO Authentication (password) successful!
+2026-08-17 07:41:02,219 INFO Connected (version 2.0, client Cisco-1.25)
+2026-08-17 07:41:02,473 INFO Authentication (password) successful!
+2026-08-17 07:42:10,750 INFO Connected (version 2.0, client Cisco-1.25)
+2026-08-17 07:42:11,000 INFO Authentication (password) successful!
+2026-08-17 07:44:05,149 INFO Connected (version 2.0, client Cisco-1.25)
+2026-08-17 07:44:05,403 INFO Authentication (password) successful!
+2026-08-17 07:44:05,894 ERROR Failed to connect to 192.168.1.101: Socket is closed
+2026-08-17 07:45:53,240 INFO Connected (version 2.0, client Cisco-1.25)
+2026-08-17 07:45:53,495 INFO Authentication (password) successful!
+2026-08-17 07:48:29,067 INFO Connected (version 2.0, client Cisco-1.25)
+2026-08-17 07:48:29,322 INFO Authentication (password) successful!
+2026-08-17 08:02:48,510 INFO Script started.
+2026-08-17 08:02:48,510 WARNING Example warning - device unreachable.
+2026-08-17 08:02:48,512 ERROR invalid JSON in file: ../data_formats/switch.json
+2026-08-17 08:02:48,512 ERROR File not found: ../data_formats/switch2.json
+2026-08-17 08:03:52,807 INFO Script started.
+2026-08-17 08:03:52,807 WARNING Example warning - device unreachable.
+2026-08-17 08:03:52,807 ERROR File not found: ../data_formats/switch2.json
